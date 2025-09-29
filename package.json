@@ -1,0 +1,16 @@
+{
+    "name": "opensearch-realestate-demo",
+    "type": "module",
+    "private": true,
+    "scripts": { "start": "node server.js" },
+    "dependencies": {
+      "@aws-crypto/sha256-js": "^5.0.0",
+      "@aws-sdk/credential-provider-node": "^3.0.0",
+      "@aws-sdk/protocol-http": "^3.0.0",
+      "@aws-sdk/signature-v4": "^3.0.0",
+      "cors": "^2.8.5",
+      "express": "^4.19.2",
+      "node-fetch": "^3.3.2"
+    }
+  }
+  
